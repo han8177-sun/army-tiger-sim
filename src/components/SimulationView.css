@@ -92,3 +92,28 @@
   75% { transform: translateX(-10px); }
   100% { transform: translateX(0); }
 }
+
+/* Mobile Responsive adjustments */
+@media (max-width: 768px) {
+  .sim-container {
+    height: 400px;
+  }
+  .sim-unit-wrapper {
+    width: 60px;
+    height: 60px;
+  }
+  .sim-header h2 {
+    font-size: 1.2rem;
+  }
+  @keyframes shoot-right {
+    0% { left: 30px; opacity: 1; }
+    100% { left: 150px; opacity: 0; }
+  }
+  @keyframes shoot-left {
+    0% { right: 30px; opacity: 1; }
+    100% { right: 150px; opacity: 0; }
+  }
+  .explosion {
+    font-size: 4rem;
+  }
+}

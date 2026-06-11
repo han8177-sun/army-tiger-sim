@@ -46,7 +46,7 @@ const DroppableZone: FC<{ zone: DropZone }> = ({ zone }) => {
 const GameBoard: FC<GameBoardProps> = ({ zones, phase }) => {
   return (
     <div className="battle-map-container">
-      <div className="battle-map" style={{ backgroundImage: "url('/assets/battle_map.png')" }}>
+      <div className="battle-map" style={{ backgroundImage: "url('./assets/battle_map.png')" }}>
         {zones.map(zone => (
           <DroppableZone key={zone.id} zone={zone} />
         ))}

@@ -41,7 +41,7 @@ export const UNIT_DATA: Record<UnitType, Unit> = {
     name: '정찰 드론',
     description: '공중에서 산악/수풀 지역 매복 확인',
     icon: '🚁', 
-    imagePath: '/assets/recon_drone.png',
+    imagePath: './assets/recon_drone.png',
     team: 'BLUE'
   },
   SUICIDE_DRONE: {
@@ -50,7 +50,7 @@ export const UNIT_DATA: Record<UnitType, Unit> = {
     name: '자폭 드론',
     description: '적 핵심 화력 공중 즉각 타격',
     icon: '✈️',
-    imagePath: '/assets/suicide_drone.png',
+    imagePath: './assets/suicide_drone.png',
     team: 'BLUE'
   },
   UNMANNED_VEHICLE: {
@@ -59,7 +59,7 @@ export const UNIT_DATA: Record<UnitType, Unit> = {
     name: '무인수색차량',
     description: '지상 위험 요소 선제 탐지',
     icon: '🚙',
-    imagePath: '/assets/unmanned_vehicle.png',
+    imagePath: './assets/unmanned_vehicle.png',
     team: 'BLUE'
   },
   QUADRUPED_ROBOT: {
@@ -68,7 +68,7 @@ export const UNIT_DATA: Record<UnitType, Unit> = {
     name: '다족보행로봇',
     description: '차량 진입 불가 험지 수색',
     icon: '🐕',
-    imagePath: '/assets/quadruped_robot.png',
+    imagePath: './assets/quadruped_robot.png',
     team: 'BLUE'
   },
   EOD_ROBOT: {
@@ -77,7 +77,7 @@ export const UNIT_DATA: Record<UnitType, Unit> = {
     name: '폭발물제거로봇',
     description: '장애물/지뢰지대 통로 개척',
     icon: '💣',
-    imagePath: '/assets/eod_robot.png',
+    imagePath: './assets/eod_robot.png',
     team: 'BLUE'
   },
   MANNED_ARMOR: {
@@ -86,7 +86,7 @@ export const UNIT_DATA: Record<UnitType, Unit> = {
     name: '차륜형 장갑차 (유인)',
     description: '보병 탑승 후 거점 최종 확보',
     icon: '🛡️',
-    imagePath: '/assets/manned_armor.png',
+    imagePath: './assets/manned_armor.png',
     team: 'BLUE'
   }
 };
@@ -96,14 +96,14 @@ export const ENEMY_DATA: Record<EnemyType, EnemyUnit> = {
     id: 'ENEMY_TANK',
     type: 'ENEMY_TANK',
     name: '적 전차',
-    imagePath: '/assets/enemy_tank.png',
+    imagePath: './assets/enemy_tank.png',
     team: 'RED'
   },
   ENEMY_BUNKER: {
     id: 'ENEMY_BUNKER',
     type: 'ENEMY_BUNKER',
     name: '적 벙커',
-    imagePath: '/assets/enemy_bunker.png',
+    imagePath: './assets/enemy_bunker.png',
     team: 'RED'
   }
 };

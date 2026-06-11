@@ -109,3 +109,18 @@
   from { background: rgba(255, 0, 0, 0.1); }
   to { background: rgba(255, 0, 0, 0.4); }
 }
+
+/* Mobile Responsive adjustments */
+@media (max-width: 768px) {
+  .battle-map-container {
+    height: 400px;
+  }
+  .drop-zone {
+    width: 60px;
+    height: 60px;
+  }
+  .red-alert-overlay h2 {
+    font-size: 1.5rem;
+    letter-spacing: 2px;
+  }
+}

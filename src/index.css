@@ -31,7 +31,8 @@ body {
   font-family: var(--font-ui);
   background-color: var(--bg-color);
   color: var(--text-main);
-  overflow: hidden; /* Lock scrolling for touch table */
+  overflow-x: hidden; 
+  overflow-y: auto; /* Allow scrolling for mobile */
   width: 100vw;
   height: 100vh;
   background-image: 

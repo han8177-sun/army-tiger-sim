@@ -117,3 +117,37 @@ h2 {
   text-shadow: 0 0 20px var(--accent-color);
   margin: 40px 0;
 }
+
+/* Mobile Responsive adjustments */
+@media (max-width: 768px) {
+  .app-container {
+    height: auto;
+    min-height: 100vh;
+  }
+  
+  .game-layout {
+    flex-direction: column;
+    padding: 10px;
+    gap: 15px;
+    height: auto;
+  }
+  
+  .left-panel, .right-panel {
+    width: 100%;
+    min-height: 300px;
+  }
+  
+  .center-panel {
+    width: 100%;
+    min-height: 450px;
+  }
+
+  .simulate-btn {
+    padding: 10px 20px;
+    font-size: 1.2rem;
+  }
+
+  .score-board {
+    font-size: 3rem;
+  }
+}

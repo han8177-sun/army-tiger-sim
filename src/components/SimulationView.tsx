@@ -52,7 +52,7 @@ const SimulationView: FC<SimulationViewProps> = ({ zones, onComplete }) => {
       </div>
 
       <div className="battle-map-container sim-container">
-        <div className="battle-map" style={{ backgroundImage: "url('/assets/battle_map.png')" }}>
+        <div className="battle-map" style={{ backgroundImage: "url('./assets/battle_map.png')" }}>
           {zones.map((zone) => {
             const blueUnit = zone.unitId ? UNIT_DATA[zone.unitId as keyof typeof UNIT_DATA] : null;
             const redUnit = zone.enemyId ? ENEMY_DATA[zone.enemyId as keyof typeof ENEMY_DATA] : null;
