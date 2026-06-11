@@ -1,0 +1,69 @@
+@import url('https://fonts.googleapis.com/css2?family=Orbitron:wght@400;500;700;900&family=Rajdhani:wght@400;500;600;700&display=swap');
+
+:root {
+  /* TIGER Military Sci-Fi Palette */
+  --bg-color: #0b0f0b;
+  --panel-bg: rgba(20, 30, 20, 0.85);
+  --panel-border: #2a3a2a;
+  --primary-color: #7ab55c;
+  --secondary-color: #4a6b38;
+  --accent-color: #b5e853; /* Neon green/yellow */
+  --danger-color: #ff4a4a;
+  --warning-color: #f7b731;
+  --text-main: #e0f0e0;
+  --text-muted: #8a9a8a;
+  
+  --font-display: 'Orbitron', sans-serif;
+  --font-ui: 'Rajdhani', sans-serif;
+
+  /* Layout */
+  --header-height: 80px;
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+  user-select: none; /* Prevent text selection for touch displays */
+}
+
+body {
+  font-family: var(--font-ui);
+  background-color: var(--bg-color);
+  color: var(--text-main);
+  overflow: hidden; /* Lock scrolling for touch table */
+  width: 100vw;
+  height: 100vh;
+  background-image: 
+    radial-gradient(circle at center, transparent 0%, var(--bg-color) 100%),
+    repeating-linear-gradient(0deg, transparent, transparent 20px, rgba(122, 181, 92, 0.03) 20px, rgba(122, 181, 92, 0.03) 21px),
+    repeating-linear-gradient(90deg, transparent, transparent 20px, rgba(122, 181, 92, 0.03) 20px, rgba(122, 181, 92, 0.03) 21px);
+}
+
+h1, h2, h3, h4, h5, h6 {
+  font-family: var(--font-display);
+  letter-spacing: 1px;
+}
+
+button {
+  font-family: var(--font-display);
+  cursor: pointer;
+  border: none;
+  outline: none;
+}
+
+/* Scrollbar styling for any overflowing elements */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+::-webkit-scrollbar-track {
+  background: rgba(0, 0, 0, 0.2);
+}
+::-webkit-scrollbar-thumb {
+  background: var(--secondary-color);
+  border-radius: 4px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: var(--primary-color);
+}

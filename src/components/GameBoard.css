@@ -1,0 +1,111 @@
+.battle-map-container {
+  width: 100%;
+  height: 600px;
+  position: relative;
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: 0 0 30px rgba(0, 255, 128, 0.2);
+  border: 2px solid var(--secondary-color);
+}
+
+.battle-map {
+  width: 100%;
+  height: 100%;
+  background-size: cover;
+  background-position: center;
+  position: relative;
+}
+
+.drop-zone {
+  position: absolute;
+  width: 100px;
+  height: 100px;
+  transform: translate(-50%, -50%); /* Center on X/Y */
+  border: 2px dashed rgba(255, 255, 255, 0.3);
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: all 0.3s ease;
+  z-index: 10;
+}
+
+.drop-zone.left {
+  border-color: rgba(0, 255, 128, 0.5);
+  background: rgba(0, 255, 128, 0.05);
+}
+
+.drop-zone.right {
+  border-color: rgba(255, 50, 50, 0.5);
+  background: rgba(255, 50, 50, 0.05);
+}
+
+.drop-zone.highlight {
+  border-color: var(--accent-color);
+  background: rgba(0, 255, 128, 0.3);
+  box-shadow: 0 0 15px var(--accent-color);
+  transform: translate(-50%, -50%) scale(1.1);
+}
+
+.zone-indicator {
+  font-size: 0.8rem;
+  color: var(--accent-color);
+  text-shadow: 0 0 5px black;
+  font-weight: bold;
+}
+
+.placed-unit {
+  width: 90%;
+  height: 90%;
+  background-size: cover;
+  background-position: center;
+  border-radius: 8px;
+  animation: drop-in 0.3s ease-out;
+  box-shadow: 0 5px 15px rgba(0,0,0,0.8);
+}
+
+.placed-unit.blue-team {
+  border: 2px solid var(--accent-color);
+  box-shadow: 0 0 15px var(--accent-color), inset 0 0 10px rgba(0,0,0,0.8);
+}
+
+.placed-unit.red-team {
+  border: 2px solid #ff3333;
+  box-shadow: 0 0 15px #ff3333, inset 0 0 10px rgba(0,0,0,0.8);
+  animation: pulse-red 2s infinite;
+}
+
+.red-alert-overlay {
+  position: absolute;
+  top: 0; left: 0; right: 0; bottom: 0;
+  background: rgba(255, 0, 0, 0.2);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 50;
+  pointer-events: none;
+  animation: alert-flash 1s infinite alternate;
+}
+
+.red-alert-overlay h2 {
+  color: #ff3333;
+  font-size: 3rem;
+  text-shadow: 0 0 20px black, 0 0 10px #ff3333;
+  letter-spacing: 5px;
+}
+
+@keyframes drop-in {
+  0% { transform: scale(1.5); opacity: 0; }
+  100% { transform: scale(1); opacity: 1; }
+}
+
+@keyframes pulse-red {
+  0% { box-shadow: 0 0 10px #ff3333; }
+  50% { box-shadow: 0 0 25px #ff3333; }
+  100% { box-shadow: 0 0 10px #ff3333; }
+}
+
+@keyframes alert-flash {
+  from { background: rgba(255, 0, 0, 0.1); }
+  to { background: rgba(255, 0, 0, 0.4); }
+}

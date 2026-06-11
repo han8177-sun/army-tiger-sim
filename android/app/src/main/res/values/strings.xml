@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name"> Army TIGER</string>
+    <string name="title_activity_main"> Army TIGER</string>
+    <string name="package_name">com.armytiger.sim</string>
+    <string name="custom_url_scheme">com.armytiger.sim</string>
+</resources>

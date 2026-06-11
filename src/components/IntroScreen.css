@@ -1,0 +1,128 @@
+.intro-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  height: 100vh;
+  width: 100vw;
+  background: radial-gradient(circle at center, #1a2a1a 0%, #0b0f0b 100%);
+  position: relative;
+}
+
+.intro-container::before {
+  content: '';
+  position: absolute;
+  top: 0; left: 0; right: 0; bottom: 0;
+  background: 
+    linear-gradient(rgba(18, 16, 16, 0) 50%, rgba(0, 0, 0, 0.25) 50%),
+    linear-gradient(90deg, rgba(255, 0, 0, 0.06), rgba(0, 255, 0, 0.02), rgba(0, 0, 255, 0.06));
+  background-size: 100% 2px, 3px 100%;
+  pointer-events: none;
+}
+
+.glitch-wrapper {
+  margin-bottom: 20px;
+}
+
+.glitch {
+  font-size: 6rem;
+  font-weight: 900;
+  color: var(--primary-color);
+  position: relative;
+  text-shadow: 0 0 10px rgba(122, 181, 92, 0.5);
+  animation: glitch-anim 3s infinite;
+}
+
+.glitch::before, .glitch::after {
+  content: attr(data-text);
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  opacity: 0.8;
+}
+
+.glitch::before {
+  color: var(--accent-color);
+  z-index: -1;
+  animation: glitch-anim-2 4s infinite linear alternate-reverse;
+}
+
+.glitch::after {
+  color: #0ff;
+  z-index: -2;
+  animation: glitch-anim-3 3s infinite linear alternate-reverse;
+}
+
+.subtitle {
+  font-size: 2rem;
+  color: var(--text-main);
+  margin-bottom: 60px;
+  letter-spacing: 4px;
+  text-transform: uppercase;
+}
+
+.message-box {
+  background: rgba(20, 30, 20, 0.7);
+  border: 1px solid var(--primary-color);
+  padding: 30px 50px;
+  border-radius: 4px;
+  box-shadow: 0 0 20px rgba(122, 181, 92, 0.2) inset;
+  margin-bottom: 60px;
+  text-align: center;
+}
+
+.typing-text {
+  font-size: 1.5rem;
+  color: var(--accent-color);
+  overflow: hidden;
+  white-space: nowrap;
+  border-right: 2px solid var(--accent-color);
+  animation: typing 2s steps(40, end) forwards, blink 1s step-end infinite;
+  width: 0;
+}
+
+.typing-text.delay {
+  animation: typing 2s steps(40, end) 2s forwards, blink 1s step-end infinite;
+  opacity: 0;
+  animation-fill-mode: forwards;
+}
+
+.start-btn {
+  background: transparent;
+  border: 2px solid var(--primary-color);
+  color: var(--primary-color);
+  padding: 20px 60px;
+  font-size: 1.8rem;
+  text-transform: uppercase;
+  position: relative;
+  overflow: hidden;
+  transition: all 0.3s;
+  box-shadow: 0 0 15px rgba(122, 181, 92, 0.3);
+}
+
+.start-btn:hover {
+  background: var(--primary-color);
+  color: var(--bg-color);
+  box-shadow: 0 0 30px rgba(122, 181, 92, 0.6);
+  transform: scale(1.05);
+}
+
+@keyframes glitch-anim {
+  0% { transform: translate(0) }
+  20% { transform: translate(-2px, 2px) }
+  40% { transform: translate(-2px, -2px) }
+  60% { transform: translate(2px, 2px) }
+  80% { transform: translate(2px, -2px) }
+  100% { transform: translate(0) }
+}
+
+@keyframes typing {
+  from { width: 0; opacity: 1; }
+  to { width: 100%; opacity: 1; border-color: transparent; }
+}
+
+@keyframes blink {
+  50% { border-color: transparent; }
+}

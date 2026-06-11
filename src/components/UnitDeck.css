@@ -1,0 +1,64 @@
+.unit-deck {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+  overflow-y: auto;
+  padding-right: 5px;
+}
+
+.unit-card {
+  display: flex;
+  background: rgba(30, 45, 30, 0.8);
+  border: 1px solid var(--secondary-color);
+  border-radius: 8px;
+  padding: 10px;
+  cursor: grab;
+  transition: all 0.2s ease;
+  user-select: none;
+  touch-action: none; /* Crucial for dnd-kit on touch screens */
+}
+
+.unit-card:hover:not(.deployed) {
+  border-color: var(--accent-color);
+  box-shadow: 0 0 10px rgba(122, 181, 92, 0.4);
+  transform: translateX(-5px);
+}
+
+.unit-card.dragging {
+  cursor: grabbing;
+  opacity: 0.8;
+  box-shadow: 0 10px 20px rgba(0, 0, 0, 0.5);
+}
+
+.unit-card.deployed {
+  opacity: 0.3;
+  cursor: not-allowed;
+  filter: grayscale(100%);
+}
+
+.unit-card-image {
+  margin-right: 15px;
+  width: 80px;
+  height: 80px;
+  background-size: cover;
+  background-position: center;
+  border-radius: 8px;
+  border: 1px solid var(--secondary-color);
+  box-shadow: inset 0 0 10px rgba(0,0,0,0.8);
+}
+
+.unit-card-info h3 {
+  color: var(--accent-color);
+  font-size: 1.1rem;
+  margin: 0 0 5px 0;
+  border: none;
+  padding: 0;
+  text-align: left;
+}
+
+.unit-card-info p {
+  color: var(--text-muted);
+  font-size: 0.85rem;
+  line-height: 1.3;
+}
